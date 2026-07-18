@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "32817808993",
+    "project_id": "familysafecircle",
+    "storage_bucket": "familysafecircle.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:32817808993:android:ed9911101c5af488314c20",
+        "android_client_info": {
+          "package_name": "com.example.familysafecircle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzDp6Et621HX1DSIzCWLnP8tHo3tm4zNo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
